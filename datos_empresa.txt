@@ -1,0 +1,5 @@
+POLÍTICAS DE SISTEMAS - EMPRESA TECHLATAM (AÑO 2026)
+1. El horario de mantenimiento de servidores críticos es únicamente los domingos de 02:00 AM a 04:00 AM.
+2. Las contraseñas de las bases de datos de producción deben cambiarse estrictamente cada 45 días.
+3. El contacto de emergencia del Administrador de Red es el ingeniero Álvaro (Correo: alvaro@techlatam.com).
+4. Queda estrictamente prohibido abrir puertos externos sin la autorización firmada por el CTO.
